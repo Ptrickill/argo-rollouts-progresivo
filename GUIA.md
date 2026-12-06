@@ -1,13 +1,5 @@
 # Guía paso a paso: Argo Rollouts (Canary y Blue Green) en minikube
 
-Ejecuta los comandos en orden. Cada **📸 CAPTURA N** muestra el resultado obtenido; las imágenes
-están en `capturas/` y se usan también en `INFORME_plantilla.md`.
-
-> Comandos probados en Windows 11 con PowerShell. Donde Linux/macOS cambia, se indica.
-> Todos los recursos de la app están en el namespace `rollouts`.
-
----
-
 ## 0. Requisitos
 
 Instala **Docker Desktop**, **kubectl**, **minikube** y **git**.
