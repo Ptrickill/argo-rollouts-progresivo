@@ -81,4 +81,4 @@ La guía completa, con las capturas a tomar, está en `GUIA.md`.
 
 ## Autor
 
-<Daniel Diaz> · Procesos de Software
+Daniel Diaz · Procesos de Software

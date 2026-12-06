@@ -1,9 +1,9 @@
 # Informe: Despliegue progresivo con Argo Rollouts (Canary y Blue Green)
 
 **Asignatura:** Procesos de Software
-**Estudiante:** <Daniel Diaz>
-**Fecha:** <05/12/2026>
-**Repositorio público:** <Ptrickill>/https://github.com/Ptrickill/argo-rollouts-progresivo.git 
+**Estudiante:** Daniel Diaz
+**Fecha:** 05/12/2026
+**Repositorio público:** https://github.com/Ptrickill/argo-rollouts-progresivo
 
 ---
 

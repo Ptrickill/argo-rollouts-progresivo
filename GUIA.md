@@ -25,7 +25,7 @@ git --version
 ## 1. Subir el repositorio a GitHub (público)
 
 1. En GitHub: **New repository** → nombre `argo-rollouts-progresivo` → **Public** → *Create*.
-2. Desde esta carpeta (reemplaza `<Tu nombre>` en `README.md` y `<TU_USUARIO>`):
+2. Desde esta carpeta (reemplaza `<Tu nombre>` en `README.md`):
 
 ```bash
 cd argo-rollouts-progresivo
@@ -33,12 +33,10 @@ git init
 git add .
 git commit -m "v1: Rollouts canary y blue-green con imagen blue"
 git branch -M main
-git remote add origin https://github.com/<TU_USUARIO>/argo-rollouts-progresivo.git
+git remote add origin https://github.com/Ptrickill/argo-rollouts-progresivo.git
 git push -u origin main
 ```
-
-📸 **CAPTURA 2** – Repositorio en GitHub (Public) con la carpeta `k8s/`.
-
+![Repositorio](image.png)
 ---
 
 ## 2. Crear el clúster e instalar Argo Rollouts
@@ -53,9 +51,7 @@ kubectl wait --for=condition=available deployment --all -n argo-rollouts --timeo
 kubectl get pods -n argo-rollouts
 kubectl get crd | grep argoproj
 ```
-
-📸 **CAPTURA 3** – Nodo `Ready`, Pod `argo-rollouts-...` en `Running` y el CRD `rollouts.argoproj.io`.
-
+![Cluster](image.png)
 ---
 
 ## 3. Instalar el plugin `kubectl argo rollouts`
